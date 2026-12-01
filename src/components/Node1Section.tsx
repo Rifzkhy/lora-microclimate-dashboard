@@ -19,7 +19,7 @@ export function Node1Section({ latest }: Node1SectionProps) {
       : 0;
 
   return (
-    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/75 p-5 shadow-xl shadow-black/30 backdrop-blur-sm">
+    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/90 p-5 shadow-xl shadow-black/30">
       <div className="flex flex-col gap-3 border-b border-slate-800/80 pb-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-400">
@@ -66,7 +66,7 @@ export function Node1Section({ latest }: Node1SectionProps) {
             </span>
             <span className="text-sm text-slate-400">°C</span>
           </div>
-          <p className="mt-1.5 text-[11px] text-slate-500">Sensor DHT22 / BMP280</p>
+          <p className="mt-1.5 text-[11px] text-slate-400">Sensor DHT22 / BMP280</p>
         </div>
 
         {/* Kelembaban */}
@@ -83,7 +83,7 @@ export function Node1Section({ latest }: Node1SectionProps) {
             </span>
             <span className="text-sm text-slate-400">%</span>
           </div>
-          <p className="mt-1.5 text-[11px] text-slate-500">Relatif (DHT22)</p>
+          <p className="mt-1.5 text-[11px] text-slate-400">Relatif (DHT22)</p>
         </div>
 
         {/* Tekanan Barometrik */}
@@ -100,7 +100,7 @@ export function Node1Section({ latest }: Node1SectionProps) {
             </span>
             <span className="text-sm text-slate-400">hPa</span>
           </div>
-          <p className="mt-1.5 text-[11px] text-slate-500">Barometrik (BMP280)</p>
+          <p className="mt-1.5 text-[11px] text-slate-400">Barometrik (BMP280)</p>
         </div>
 
         {/* Jarak Ultrasonik HC-SR04 */}

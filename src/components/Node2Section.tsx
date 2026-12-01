@@ -22,7 +22,7 @@ export function Node2Section({ latest }: Node2SectionProps) {
       : 0;
 
   return (
-    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/75 p-5 shadow-xl shadow-black/30 backdrop-blur-sm">
+    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/90 p-5 shadow-xl shadow-black/30">
       <div className="flex flex-col gap-3 border-b border-slate-800/80 pb-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-amber-500/30 bg-amber-500/10 text-amber-400">
@@ -67,7 +67,7 @@ export function Node2Section({ latest }: Node2SectionProps) {
             </span>
             <span className="font-mono text-sm font-semibold tabular-nums text-slate-200">
               ADC: {formatMetric(rainValue, 0)}
-              <span className="text-xs font-normal text-slate-500"> / 4095</span>
+              <span className="text-xs font-normal text-slate-400"> / 4095</span>
             </span>
           </div>
 
@@ -78,7 +78,7 @@ export function Node2Section({ latest }: Node2SectionProps) {
                 style={{ width: `${rainPct}%` }}
               />
             </div>
-            <div className="mt-1 flex justify-between font-mono text-[10px] text-slate-500">
+            <div className="mt-1 flex justify-between font-mono text-[11px] text-slate-400">
               <span>0 (Deras)</span>
               <span>1500–3000 (Gerimis)</span>
               <span>4095 (Kering)</span>
@@ -100,7 +100,7 @@ export function Node2Section({ latest }: Node2SectionProps) {
             </span>
             <span className="text-sm text-slate-400">°C</span>
           </div>
-          <p className="mt-1.5 text-[11px] text-slate-500">Sensor BMP180</p>
+          <p className="mt-1.5 text-[11px] text-slate-400">Sensor BMP180</p>
         </div>
 
         {/* Tekanan Barometrik BMP180 */}
@@ -117,7 +117,7 @@ export function Node2Section({ latest }: Node2SectionProps) {
             </span>
             <span className="text-sm text-slate-400">hPa</span>
           </div>
-          <p className="mt-1.5 text-[11px] text-slate-500">Sensor BMP180</p>
+          <p className="mt-1.5 text-[11px] text-slate-400">Sensor BMP180</p>
         </div>
       </div>
     </section>

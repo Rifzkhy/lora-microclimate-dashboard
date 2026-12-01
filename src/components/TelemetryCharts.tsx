@@ -62,7 +62,7 @@ export function TelemetryCharts({ records }: TelemetryChartsProps) {
   const showDistanceRain = activeTab === "all" || activeTab === "distance_rain";
 
   return (
-    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/75 p-5 shadow-xl shadow-black/30 backdrop-blur-sm">
+    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/90 p-5 shadow-xl shadow-black/30">
       <div className="flex flex-col gap-3 border-b border-slate-800/80 pb-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-2.5">
           <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-emerald-400">
@@ -78,7 +78,11 @@ export function TelemetryCharts({ records }: TelemetryChartsProps) {
           </div>
         </div>
 
-        <div className="inline-flex rounded-xl border border-slate-800 bg-slate-950/80 p-1 text-xs">
+        <div
+          role="tablist"
+          aria-label="Filter grafik telemetri"
+          className="inline-flex gap-1 rounded-xl border border-slate-800 bg-slate-950/80 p-1 text-xs"
+        >
           {(
             [
               { id: "all", label: "Semua Grafik" },
@@ -89,8 +93,10 @@ export function TelemetryCharts({ records }: TelemetryChartsProps) {
             <button
               key={tab.id}
               type="button"
+              role="tab"
+              aria-selected={activeTab === tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`rounded-lg px-3 py-1.5 font-medium transition-colors ${
+              className={`min-h-9 rounded-lg px-3 py-1.5 font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400/70 ${
                 activeTab === tab.id
                   ? "bg-slate-800 text-emerald-300 shadow-sm"
                   : "text-slate-400 hover:text-slate-200"

@@ -26,19 +26,19 @@ function PayloadSummary({ row }: { row: TelemetryRecord }) {
   return (
     <div className="flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs text-slate-300">
       <span>
-        <span className="text-slate-500">T:</span> {temp}
+        <span className="text-slate-400">T:</span> {temp}
       </span>
       <span>
-        <span className="text-slate-500">H:</span> {hum}
+        <span className="text-slate-400">H:</span> {hum}
       </span>
       <span>
-        <span className="text-slate-500">P:</span> {press}
+        <span className="text-slate-400">P:</span> {press}
       </span>
       <span>
-        <span className="text-slate-500">D:</span> {dist}
+        <span className="text-slate-400">D:</span> {dist}
       </span>
       <span>
-        <span className="text-slate-500">Rain:</span> {rainVal}
+        <span className="text-slate-400">Rain:</span> {rainVal}
       </span>
     </div>
   );
@@ -48,7 +48,7 @@ export function PacketLogTable({ records }: PacketLogTableProps) {
   const latestTwenty = records.slice(0, 20);
 
   return (
-    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/75 p-5 shadow-xl shadow-black/30 backdrop-blur-sm">
+    <section className="rounded-2xl border border-slate-800/90 bg-slate-900/90 p-5 shadow-xl shadow-black/30">
       <div className="flex items-center justify-between border-b border-slate-800/80 pb-4">
         <div className="flex items-center gap-2.5">
           <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-700 bg-slate-800/70 text-slate-300">
